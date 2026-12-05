@@ -33,7 +33,7 @@ class Book {
         $yearStr = ($this->year == 0) ? "год неизвестен" : "{$this->year} г.";
         return "\"{$this->title}\", {$this->author}, {$yearStr}, {$this->pages} стр.";
     }
-    public function isThick() {
+    public function isThick() { // если книга толстая, то
         return $this->pages > 500;
     }
 }
